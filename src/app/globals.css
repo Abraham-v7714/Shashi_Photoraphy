@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #121212;
+  --color-charcoal-muted: #4a4a4a;
+  --color-offwhite: #f8f8f8;
+  --color-offwhite-darker: #f0f0f0;
+  --color-accent: #121212;
+  --color-border-light: rgba(18, 18, 18, 0.08);
+  --color-border-medium: rgba(18, 18, 18, 0.15);
+
+  --font-cormorant: var(--font-cormorant);
+  --font-jakarta: var(--font-jakarta);
+}
+
+@layer base {
+  :root {
+    --background: #f8f8f8;
+    --foreground: #121212;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-jakarta), sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-cormorant), serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .font-serif {
+    font-family: var(--font-cormorant), serif;
+  }
+  
+  .font-sans {
+    font-family: var(--font-jakarta), sans-serif;
+  }
+}
